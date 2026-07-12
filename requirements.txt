@@ -1,0 +1,10 @@
+python-telegram-bot>=21.0,<23.0
+SQLAlchemy>=2.0,<3.0
+asyncpg>=0.29
+alembic>=1.13
+redis>=5.0
+pydantic-settings>=2.2
+cryptography>=42.0
+aiofiles>=23.2
+pytest>=8.0
+pytest-asyncio>=0.23
